@@ -90,7 +90,18 @@ SELECT * FROM likes;
 
 SELECT * FROM posts WHERE user_id ='3675f9fb-6d4e-4dd0-9cd1-0f95490f307c';
 
-SELECT * FROM users WHERE username 
+SELECT * FROM users WHERE username LIKE 'p%';
+
+SELECT * FROM posts WHERE  created_at >'2026-11-27 11:58:53.007032';
+
+SELECT * FROM posts ORDER BY created_at DESC;
+
+SELECT COUNT(*) As registered_users from users;
+
+SELECT COUNT(*) As posts from posts;
+
+SELECT COUNT(*) As comments from comments;
+
 
 
 
